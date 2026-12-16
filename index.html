@@ -1,0 +1,1700 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cool Works Heating &amp; Cooling, LLC | Honest AC Repair in Parrish &amp; Manatee County, FL</title>
+    <meta
+      name="description"
+      content="Veteran-owned, owner-operated AC repair, maintenance, and HVAC service in Parrish, Bradenton, Lakewood Ranch, and Sarasota. $125 diagnostic fee, free second opinions, and no contracts. Call 941-685-0194."
+    />
+    <meta property="og:title" content="Cool Works Heating &amp; Cooling, LLC | Honest AC Repair in Parrish, FL" />
+    <meta
+      property="og:description"
+      content="Owner-operated HVAC service by U.S. Marine Corps veteran Jim Hoffman. Upfront pricing, $125 diagnostic fee, free second opinions, and zero contracts across Manatee &amp; Sarasota Counties."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F2A43" />
+
+    <!-- Fonts: Oswald (Display), DM Sans (Body), JetBrains Mono (Work Order Labels & Prices) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@500;600;700&family=Oswald:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              kraft: {
+                50: '#FAF6EE',
+                100: '#F3EBDD',
+                200: '#E7DAC3',
+                300: '#D6C4A5',
+              },
+              ink: '#1B1B1B',
+              navy: {
+                900: '#0F2A43',
+                950: '#091B2C',
+              },
+              aqua: {
+                400: '#7FC8C2',
+                500: '#5BB5AD',
+              },
+              sun: {
+                500: '#E4572E',
+                600: '#CA431C',
+              },
+            },
+            fontFamily: {
+              display: ['"Oswald"', 'system-ui', 'sans-serif'],
+              sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --kraft: #f3ebdd;
+        --paper: #faf6ee;
+        --ink: #1b1b1b;
+        --sun: #e4572e;
+        --navy: #0f2a43;
+        --aqua: #7fc8c2;
+      }
+
+      body {
+        font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+        color: var(--ink);
+        background-color: var(--kraft);
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      /* CSS-only subtle kraft paper grain overlay */
+      .paper-grain {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+      }
+
+      .font-display {
+        font-family: 'Oswald', system-ui, sans-serif;
+      }
+
+      .font-mono {
+        font-family: 'JetBrains Mono', ui-monospace, monospace;
+      }
+
+      .text-balance {
+        text-wrap: balance;
+      }
+
+      section[id],
+      footer[id] {
+        scroll-margin-top: 5.5rem;
+      }
+
+      /* Hard offset shadows & interactive press physics */
+      .shadow-hard {
+        box-shadow: 4px 4px 0px #1b1b1b;
+      }
+
+      .shadow-hard-lg {
+        box-shadow: 6px 6px 0px #1b1b1b;
+      }
+
+      .shadow-hard-light {
+        box-shadow: 5px 5px 0px #7fc8c2;
+      }
+
+      .btn-hard {
+        border: 2px solid #1b1b1b;
+        box-shadow: 3px 3px 0px #1b1b1b;
+        transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+          background-color 150ms ease;
+      }
+
+      .btn-hard:hover {
+        transform: translate(1px, 1px);
+        box-shadow: 2px 2px 0px #1b1b1b;
+      }
+
+      .btn-hard:active {
+        transform: translate(3px, 3px);
+        box-shadow: 0px 0px 0px #1b1b1b;
+      }
+
+      /* Perforated ticket edges */
+      .ticket-perforation-top {
+        background-image: radial-gradient(circle at 10px 0, var(--kraft) 5px, transparent 5.5px);
+        background-size: 20px 10px;
+        background-repeat: repeat-x;
+      }
+
+      .ticket-perforation-bottom {
+        background-image: radial-gradient(circle at 10px 10px, var(--kraft) 5px, transparent 5.5px);
+        background-size: 20px 10px;
+        background-repeat: repeat-x;
+      }
+
+      /* Clipped luggage/shipping tag corner */
+      .shipping-tag {
+        clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+      }
+
+      /* Warm duotone photo treatment matching kraft & navy palette */
+      .photo-warm-frame {
+        background-color: #0f2a43;
+      }
+
+      .photo-warm-img {
+        filter: sepia(18%) contrast(1.04) saturate(0.88);
+        transition: filter 200ms ease;
+      }
+
+      .photo-warm-frame:hover .photo-warm-img {
+        filter: sepia(8%) contrast(1.06) saturate(0.95);
+      }
+
+      /* Rubber stamp badge & thump reveal */
+      .stamp-badge {
+        border: 2px solid currentColor;
+        box-shadow: inset 0 0 0 1px currentColor;
+        transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease;
+      }
+
+      .js-anim-ready .stamp-thump {
+        opacity: 0;
+        transform: scale(1.22) rotate(var(--stamp-rot-start, -5deg));
+      }
+
+      .js-anim-ready .stamp-thump.is-stamped {
+        opacity: 1;
+        transform: scale(1) rotate(var(--stamp-rot, -2deg));
+      }
+
+      /* Staggered fade-up on sections */
+      .reveal-item {
+        opacity: 1;
+        transform: translateY(0);
+        transition: opacity 420ms cubic-bezier(0.16, 1, 0.3, 1),
+          transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .js-anim-ready .reveal-item:not(.is-visible) {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      .js-anim-ready .reveal-item.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Checklist tick animation on scroll */
+      .check-box-path {
+        stroke-dasharray: 28;
+        stroke-dashoffset: 0;
+        transition: stroke-dashoffset 280ms cubic-bezier(0.16, 1, 0.3, 1) 120ms;
+      }
+
+      .js-anim-ready .checklist-step:not(.is-checked) .check-box-path {
+        stroke-dashoffset: 28;
+      }
+
+      .js-anim-ready .checklist-step.is-checked .check-box-path {
+        stroke-dashoffset: 0;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .reveal-item,
+        .js-anim-ready .reveal-item:not(.is-visible),
+        .stamp-thump,
+        .js-anim-ready .stamp-thump,
+        .check-box-path,
+        .js-anim-ready .checklist-step:not(.is-checked) .check-box-path,
+        .btn-hard {
+          opacity: 1 !important;
+          transform: none !important;
+          stroke-dashoffset: 0 !important;
+          transition: none !important;
+        }
+      }
+
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible {
+        outline: 3px solid #0f2a43;
+        outline-offset: 2px;
+      }
+    </style>
+
+    <!-- LocalBusiness + HVACBusiness JSON-LD Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["LocalBusiness", "HVACBusiness"],
+        "name": "Cool Works Heating & Cooling, LLC",
+        "description": "Owner-operated heating and air conditioning repair, maintenance, and system replacement in Parrish, Florida and Manatee & Sarasota Counties. Owned and operated by U.S. Marine Corps veteran Jim Hoffman.",
+        "telephone": "+1-941-685-0194",
+        "email": "Coolworks2016@yahoo.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Jim Hoffman",
+          "jobTitle": "Owner & HVAC Technician"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Parrish",
+          "addressRegion": "FL",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Parrish", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Ruskin", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Sun City Center", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Bradenton", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Palmetto", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Ellenton", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Lakewood Ranch", "containedInPlace": { "@type": "State", "name": "Florida" } },
+          { "@type": "City", "name": "Sarasota", "containedInPlace": { "@type": "State", "name": "Florida" } }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "HVAC Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AC Diagnostic & Travel"
+              },
+              "price": "125.00",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "One-Time AC Maintenance"
+              },
+              "price": "125.00",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Twice-a-Year AC Maintenance Plan"
+              },
+              "price": "159.00",
+              "priceCurrency": "USD"
+            }
+          ]
+        }
+      }
+    </script>
+  </head>
+
+  <body class="paper-grain bg-kraft-100 text-ink pb-24 md:pb-0">
+    <!-- Accessibility Skip Link -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-navy-900 focus:text-kraft-50 focus:px-4 focus:py-2 focus:border-2 focus:border-ink focus:font-mono focus:text-xs focus:font-bold"
+    >
+      SKIP TO MAIN CONTENT
+    </a>
+
+    <!-- 1. HEADER -->
+    <header class="sticky top-0 z-40 bg-kraft-100/95 backdrop-blur-sm border-b-2 border-ink">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-[74px] flex items-center justify-between gap-4 lg:gap-8">
+        <!-- Zone 1: Brand Wordmark -->
+        <a
+          href="#top"
+          class="font-display font-bold text-xl sm:text-2xl uppercase tracking-tight text-ink whitespace-nowrap shrink-0 flex items-center gap-2.5"
+        >
+          <span
+            class="w-8 h-8 bg-navy-900 text-aqua-400 border-2 border-ink flex items-center justify-center shrink-0"
+            aria-hidden="true"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 3v18m0-18l-3 3m3-3l3 3m-3 15l-3-3m3 3l3-3M3 12h18M3 12l3-3m-3 3l3 3m15-3l-3-3m3 3l-3 3"
+              />
+            </svg>
+          </span>
+          <span>Cool Works Heating &amp; Cooling</span>
+        </a>
+
+        <!-- Zone 2: Anchor Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7 text-sm font-semibold uppercase tracking-wide text-ink/80">
+          <a href="#services" class="hover:text-ink hover:underline decoration-2 underline-offset-4 transition-colors whitespace-nowrap shrink-0">Services</a>
+          <a href="#pricing" class="hover:text-ink hover:underline decoration-2 underline-offset-4 transition-colors whitespace-nowrap shrink-0">Pricing</a>
+          <a href="#about" class="hover:text-ink hover:underline decoration-2 underline-offset-4 transition-colors whitespace-nowrap shrink-0">About</a>
+          <a href="#areas" class="hover:text-ink hover:underline decoration-2 underline-offset-4 transition-colors whitespace-nowrap shrink-0">Areas</a>
+          <a href="#contact" class="hover:text-ink hover:underline decoration-2 underline-offset-4 transition-colors whitespace-nowrap shrink-0">Contact</a>
+        </nav>
+
+        <!-- Zone 3: Phone + Primary CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+          <a
+            href="tel:941-685-0194"
+            class="hidden sm:inline-flex items-center gap-1.5 font-mono text-sm font-bold text-ink hover:text-sun-600 transition-colors whitespace-nowrap shrink-0 tabular-nums"
+          >
+            <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+              />
+            </svg>
+            <span>941-685-0194</span>
+          </a>
+
+          <a
+            href="https://housecallpro.com/book/Cool-Works-Heating-and-Cooling-LLC/d69f02eacda84422b735d37289356753"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center justify-center px-4 py-2 bg-sun-500 text-ink font-display font-bold uppercase tracking-wider text-sm btn-hard whitespace-nowrap shrink-0"
+          >
+            Book Online
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 border-2 border-ink bg-kraft-50 text-ink"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t-2 border-ink bg-kraft-50">
+        <nav aria-label="Mobile navigation" class="px-4 py-4 flex flex-col gap-1">
+          <a href="#services" class="mobile-nav-link px-3 py-2.5 font-display uppercase tracking-wide text-lg text-ink hover:bg-kraft-200 border-b border-dashed border-ink/20">Services</a>
+          <a href="#pricing" class="mobile-nav-link px-3 py-2.5 font-display uppercase tracking-wide text-lg text-ink hover:bg-kraft-200 border-b border-dashed border-ink/20">Pricing</a>
+          <a href="#about" class="mobile-nav-link px-3 py-2.5 font-display uppercase tracking-wide text-lg text-ink hover:bg-kraft-200 border-b border-dashed border-ink/20">About Jim</a>
+          <a href="#areas" class="mobile-nav-link px-3 py-2.5 font-display uppercase tracking-wide text-lg text-ink hover:bg-kraft-200 border-b border-dashed border-ink/20">Service Areas</a>
+          <a href="#contact" class="mobile-nav-link px-3 py-2.5 font-display uppercase tracking-wide text-lg text-ink hover:bg-kraft-200">Contact</a>
+          <div class="pt-3 mt-1">
+            <a
+              href="tel:941-685-0194"
+              class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 bg-navy-900 text-kraft-50 font-mono font-bold text-sm border-2 border-ink tabular-nums"
+            >
+              CALL 941-685-0194
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 2. HERO SECTION (SPLIT: GIANT STENCIL HEADLINE + WORK ORDER #0001 CARD) -->
+      <section id="top" class="relative border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+            <!-- Left: Giant Stencil-Style Headline, Copy & CTAs -->
+            <div class="lg:col-span-7 flex flex-col justify-center">
+              <p class="font-mono text-xs sm:text-sm font-semibold uppercase tracking-wider text-navy-900 mb-4">
+                DISPATCH LOCATION: PARRISH, FL &middot; MANATEE &amp; SARASOTA COUNTIES
+              </p>
+
+              <h1 class="font-display font-bold uppercase text-[clamp(2.5rem,5.4vw,4.6rem)] leading-[0.96] tracking-tight text-ink text-balance mb-6">
+                Honest AC Repair in Parrish &amp; Manatee County — Owned &amp; Operated by a Marine Veteran
+              </h1>
+
+              <p class="text-base sm:text-lg text-ink/85 leading-relaxed max-w-2xl mb-8">
+                No commissioned salespeople. No hidden trip charges. You pay a flat
+                <strong class="font-mono font-bold text-ink tabular-nums">$125</strong> diagnostic fee covering travel and troubleshooting, review the exact repair price in writing, and approve every repair before work begins.
+              </p>
+
+              <!-- Two Action CTAs -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
+                <a
+                  href="tel:941-685-0194"
+                  class="inline-flex items-center justify-center gap-2.5 px-6 py-4 bg-sun-500 text-ink font-display font-bold uppercase tracking-wider text-lg btn-hard whitespace-nowrap shrink-0 tabular-nums min-h-[54px]"
+                >
+                  <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                    />
+                  </svg>
+                  <span>Call 941-685-0194</span>
+                </a>
+
+                <a
+                  href="https://housecallpro.com/book/Cool-Works-Heating-and-Cooling-LLC/d69f02eacda84422b735d37289356753"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 px-6 py-4 bg-kraft-50 text-ink font-display font-bold uppercase tracking-wider text-lg btn-hard whitespace-nowrap shrink-0 min-h-[54px]"
+                >
+                  <span>Book Online</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </a>
+              </div>
+
+              <!-- Rubber-Stamp Trust Badges -->
+              <div class="pt-6 border-t-2 border-dashed border-ink/30 flex flex-wrap items-center gap-3 sm:gap-4">
+                <span
+                  class="stamp-badge stamp-thump inline-block px-3 py-1.5 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider text-navy-900 bg-kraft-50/70"
+                  style="--stamp-rot: -2deg; --stamp-rot-start: -7deg;"
+                >
+                  FLORIDA LICENSED CLASS B
+                </span>
+                <span
+                  class="stamp-badge stamp-thump inline-block px-3 py-1.5 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider text-sun-600 bg-kraft-50/70"
+                  style="--stamp-rot: 1.5deg; --stamp-rot-start: 6deg;"
+                >
+                  VETERAN-OWNED
+                </span>
+                <span
+                  class="stamp-badge stamp-thump inline-block px-3 py-1.5 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider text-ink bg-kraft-50/70"
+                  style="--stamp-rot: -1.5deg; --stamp-rot-start: -5deg;"
+                >
+                  NO CONTRACTS
+                </span>
+                <span
+                  class="stamp-badge stamp-thump inline-block px-3 py-1.5 font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider text-navy-900 bg-kraft-50/70"
+                  style="--stamp-rot: 2deg; --stamp-rot-start: 7deg;"
+                >
+                  FREE SECOND OPINIONS
+                </span>
+              </div>
+            </div>
+
+            <!-- Right: Styled WORK ORDER #0001 Card -->
+            <div class="lg:col-span-5 flex flex-col justify-center">
+              <div class="relative bg-kraft-50 border-2 border-ink shadow-hard-lg">
+                <!-- Perforated Top Accent -->
+                <div class="h-2.5 w-full ticket-perforation-top" aria-hidden="true"></div>
+
+                <!-- Work Order Header -->
+                <div class="px-6 pt-3 pb-4 border-b-2 border-ink flex items-center justify-between gap-4 bg-navy-900 text-kraft-50">
+                  <div>
+                    <p class="font-mono text-[11px] uppercase tracking-widest text-aqua-400">COOL WORKS FIELD DISPATCH</p>
+                    <p class="font-mono text-lg sm:text-xl font-bold tracking-tight tabular-nums">WORK ORDER #0001</p>
+                  </div>
+                  <div
+                    class="stamp-badge stamp-thump px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-aqua-400 border-aqua-400"
+                    style="--stamp-rot: -4deg; --stamp-rot-start: -10deg;"
+                  >
+                    UPFRONT PRICE
+                  </div>
+                </div>
+
+                <!-- Work Order Metadata Rows -->
+                <div class="px-6 py-4 border-b-2 border-dashed border-ink/35 grid grid-cols-2 gap-4 font-mono text-xs">
+                  <div>
+                    <span class="block text-ink/60 uppercase text-[10px]">TECH IN FIELD</span>
+                    <span class="font-bold text-ink">JIM HOFFMAN (OWNER)</span>
+                  </div>
+                  <div>
+                    <span class="block text-ink/60 uppercase text-[10px]">CREDENTIALS</span>
+                    <span class="font-bold text-ink">USMC VET &middot; FL CLASS B</span>
+                  </div>
+                </div>
+
+                <!-- Transparent Pricing Flow -->
+                <div class="px-6 py-5 space-y-4">
+                  <div class="flex items-start justify-between gap-4 pb-3 border-b border-dashed border-ink/25">
+                    <div>
+                      <p class="font-mono text-xs font-bold text-sun-600 uppercase">STEP 01 // DIAGNOSTIC</p>
+                      <p class="font-display font-bold uppercase text-lg text-ink leading-tight mt-0.5">
+                        Travel &amp; System Diagnosis
+                      </p>
+                      <p class="text-xs text-ink/75 mt-1">
+                        Includes trip to your home + full troubleshooting.
+                      </p>
+                    </div>
+                    <span class="font-mono text-2xl sm:text-3xl font-bold text-ink tabular-nums shrink-0">$125</span>
+                  </div>
+
+                  <div class="flex items-start justify-between gap-4 pb-3 border-b border-dashed border-ink/25">
+                    <div>
+                      <p class="font-mono text-xs font-bold text-navy-900 uppercase">STEP 02 // CUSTOMER SIGN-OFF</p>
+                      <p class="font-display font-bold uppercase text-lg text-ink leading-tight mt-0.5">
+                        You Approve the Repair
+                      </p>
+                      <p class="text-xs text-ink/75 mt-1">
+                        Clear options in plain English. Zero surprise bills.
+                      </p>
+                    </div>
+                    <span class="font-mono text-xs font-bold uppercase px-2 py-1 border-2 border-ink bg-kraft-200 text-ink shrink-0">
+                      PRE-APPROVED
+                    </span>
+                  </div>
+
+                  <div class="flex items-start justify-between gap-4">
+                    <div>
+                      <p class="font-mono text-xs font-bold text-navy-900 uppercase">STEP 03 // COMPLETION</p>
+                      <p class="font-display font-bold uppercase text-lg text-ink leading-tight mt-0.5">
+                        Fixed Right the First Time
+                      </p>
+                      <p class="text-xs text-ink/75 mt-1">
+                        Tested for proper cooling before we pack up.
+                      </p>
+                    </div>
+                    <span class="font-mono text-xs font-bold uppercase px-2 py-1 bg-aqua-400 text-ink border-2 border-ink shrink-0">
+                      COOLING OK
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Tear-off Footer Stub -->
+                <div class="px-6 py-4 bg-kraft-200/70 border-t-2 border-dashed border-ink/40 flex items-center justify-between gap-3">
+                  <p class="font-mono text-[11px] font-semibold text-ink">
+                    TOO HOT TO WAIT? 30-MIN RETURN WINDOW + &ldquo;ON MY WAY&rdquo; TEXT
+                  </p>
+                </div>
+
+                <div class="h-2.5 w-full ticket-perforation-bottom" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. WHY COOL WORKS (FIELD STANDARDS LEDGER - NO IDENTICAL 3-ICON ROW) -->
+      <section class="py-16 sm:py-20 bg-kraft-50 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-4 reveal-item">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+                FIELD STANDARDS // WHY COOL WORKS
+              </p>
+              <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance mb-5">
+                Straightforward Craft, Not Sales Scripts.
+              </h2>
+              <p class="text-base text-ink/80 leading-relaxed mb-6">
+                Most HVAC calls feel like a high-pressure pitch. We run Cool Works like a proper trade shop: honest diagnostics, fair year-round rates, and zero contracts.
+              </p>
+              <div class="inline-block border-2 border-ink bg-kraft-100 px-4 py-3 font-mono text-xs font-bold text-ink">
+                SERVICE RECORD: PARRISH &amp; MANATEE COUNTY
+              </div>
+            </div>
+
+            <div class="lg:col-span-8 divide-y-2 divide-dashed divide-ink/30 border-y-2 border-ink bg-kraft-100">
+              <article class="reveal-item p-6 sm:p-8 flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-8">
+                <span class="font-mono text-sm font-bold px-2.5 py-1 bg-navy-900 text-kraft-50 border-2 border-ink shrink-0 self-start tabular-nums">
+                  01 // NO LOCK-INS
+                </span>
+                <div>
+                  <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">
+                    We Earn Our Customers Without Contracts
+                  </h3>
+                  <p class="text-ink/80 leading-relaxed">
+                    You never have to sign a multi-year commitment or fine-print agreement. Call us for a single repair, or choose a twice-a-year maintenance plan strictly because you trust our work.
+                  </p>
+                </div>
+              </article>
+
+              <article class="reveal-item p-6 sm:p-8 flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-8">
+                <span class="font-mono text-sm font-bold px-2.5 py-1 bg-sun-500 text-ink border-2 border-ink shrink-0 self-start tabular-nums">
+                  02 // FAIR RATES
+                </span>
+                <div>
+                  <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">
+                    Low Prices All Year — No Gimmick Specials
+                  </h3>
+                  <p class="text-ink/80 leading-relaxed">
+                    We don’t dangle a fake $29 coupon just to upsell parts you don’t need. Our prices stay honest and affordable in July heat and January alike.
+                  </p>
+                </div>
+              </article>
+
+              <article class="reveal-item p-6 sm:p-8 flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-8">
+                <span class="font-mono text-sm font-bold px-2.5 py-1 bg-aqua-400 text-ink border-2 border-ink shrink-0 self-start tabular-nums">
+                  03 // OWNER ON TOOLS
+                </span>
+                <div>
+                  <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">
+                    The Owner Is an Actual Working Technician
+                  </h3>
+                  <p class="text-ink/80 leading-relaxed">
+                    Jim Hoffman works in the field himself—not behind a call-center desk. You work directly with a licensed Florida Class B HVAC contractor who diagnoses and fixes systems hands-on.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SERVICES SECTION -->
+      <section id="services" class="py-16 sm:py-20 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal-item">
+            <div class="max-w-2xl">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+                SCOPE OF WORK // HVAC SERVICES
+              </p>
+              <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance">
+                What We Fix, Maintain &amp; Replace
+              </h2>
+            </div>
+
+            <!-- Brands Spec Plate -->
+            <div class="border-2 border-ink bg-kraft-50 px-4 py-3 shadow-hard">
+              <p class="font-mono text-[10px] uppercase tracking-widest text-ink/70 mb-1">SYSTEMS &amp; BRANDS SERVICED</p>
+              <p class="font-mono text-xs sm:text-sm font-bold text-ink tracking-wide">
+                RHEEM &middot; TRANE &middot; PAYNE &middot; COMFORTMAKER
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
+            <!-- Service 01: AC Repair -->
+            <article class="reveal-item lg:col-span-3 bg-kraft-50 border-2 border-ink shadow-hard p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-3 pb-3 mb-4 border-b-2 border-dashed border-ink/30">
+                  <span class="font-mono text-xs font-bold uppercase text-sun-600">LINE ITEM 01</span>
+                  <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 border border-ink bg-kraft-200">DIAGNOSTIC $125</span>
+                </div>
+                <h3 class="font-display font-bold uppercase text-2xl sm:text-3xl text-ink mb-3">
+                  Fast, Honest AC Repair
+                </h3>
+                <p class="text-ink/80 leading-relaxed">
+                  Blowing warm air, frozen coils, weak airflow, electrical faults, or a unit that refuses to kick on. We diagnose the root problem accurately and get your approval before making any repair.
+                </p>
+              </div>
+            </article>
+
+            <!-- Service 02: New AC Systems -->
+            <article class="reveal-item lg:col-span-3 bg-kraft-50 border-2 border-ink shadow-hard overflow-hidden flex flex-col sm:flex-row">
+              <div class="sm:w-2/5 relative min-h-[190px] photo-warm-frame border-b-2 sm:border-b-0 sm:border-r-2 border-ink shrink-0">
+                <div class="absolute inset-0 flex items-center justify-center p-4 text-center text-aqua-400 font-mono text-xs">
+                  NEW AC SYSTEMS
+                </div>
+                <img
+                  src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+                  alt="Cool comfortable Florida living room powered by a properly sized residential air conditioning system"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'"
+                  class="photo-warm-img relative z-10 w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-6 sm:p-7 flex flex-col justify-between">
+                <div>
+                  <p class="font-mono text-xs font-bold uppercase text-navy-900 mb-2">LINE ITEM 02</p>
+                  <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2.5">
+                    New AC Systems (When Needed)
+                  </h3>
+                  <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                    We fix systems whenever repair makes sense. When replacement is truly the smarter call, we install properly sized systems built for Florida humidity without bloated overhead.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Service 03: Maintenance -->
+            <article class="reveal-item lg:col-span-2 bg-kraft-50 border-2 border-ink shadow-hard p-6 sm:p-7">
+              <p class="font-mono text-xs font-bold uppercase text-navy-900 mb-2">LINE ITEM 03</p>
+              <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2.5">
+                Full AC Maintenance
+              </h3>
+              <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                Thorough coil inspections, drain line clearing, and electrical checks to catch wear early. Available as a $125 one-time visit or twice-a-year plans from $159.
+              </p>
+            </article>
+
+            <!-- Service 04: Indoor Air Quality & Filters -->
+            <article class="reveal-item lg:col-span-2 bg-kraft-50 border-2 border-ink shadow-hard p-6 sm:p-7">
+              <p class="font-mono text-xs font-bold uppercase text-navy-900 mb-2">LINE ITEM 04</p>
+              <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2.5">
+                Indoor Air Quality &amp; Hard-to-Find Filters
+              </h3>
+              <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                Cleaner indoor air matters in sealed Florida homes. Ask us about indoor air quality products and sourcing hard-to-find filter sizes for your unit.
+              </p>
+            </article>
+
+            <!-- Service 05: Free Second Opinions (Navy Contrast Ticket) -->
+            <article class="reveal-item lg:col-span-2 bg-navy-900 text-kraft-50 border-2 border-ink shadow-hard p-6 sm:p-7 flex flex-col justify-between">
+              <div>
+                <p class="font-mono text-xs font-bold uppercase text-aqua-400 mb-2">LINE ITEM 05 // NO OBLIGATION</p>
+                <h3 class="font-display font-bold uppercase text-2xl text-kraft-50 mb-2.5">
+                  Free Second Opinions
+                </h3>
+                <p class="text-kraft-200 text-sm sm:text-base leading-relaxed mb-5">
+                  Told you need an expensive repair or a full system replacement? Let Jim inspect it for free before you spend thousands.
+                </p>
+              </div>
+              <a
+                href="tel:941-685-0194"
+                class="inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-wider text-aqua-400 hover:text-kraft-50 transition-colors whitespace-nowrap"
+              >
+                <span>CALL 941-685-0194</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. TRANSPARENT PRICING (TICKET-STYLE CARDS WITH PERFORATED EDGES) -->
+      <section id="pricing" class="py-16 sm:py-20 bg-kraft-200/55 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-12 reveal-item">
+            <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+              RATE SCHEDULE // TRANSPARENT PRICING
+            </p>
+            <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance mb-3">
+              Printed Rates. No Surprises.
+            </h2>
+            <p class="text-ink/80 text-base sm:text-lg">
+              Every repair price is presented clearly and pre-approved by you before work starts.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-10">
+            <!-- Ticket 1: Diagnostic Fee -->
+            <article class="reveal-item bg-kraft-50 border-2 border-ink shadow-hard flex flex-col justify-between">
+              <div>
+                <div class="h-2.5 w-full ticket-perforation-top" aria-hidden="true"></div>
+                <div class="px-6 pt-3 pb-4 border-b-2 border-dashed border-ink/35 flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold uppercase text-ink/70">TICKET #A-01</span>
+                  <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-kraft-200 border border-ink">FLAT RATE</span>
+                </div>
+                <div class="p-6 sm:p-7">
+                  <h3 class="font-display font-bold uppercase text-2xl text-ink mb-3">Diagnostic Visit</h3>
+                  <div class="flex items-baseline gap-2 mb-4">
+                    <span class="font-display font-bold text-6xl text-ink tabular-nums leading-none">$125</span>
+                    <span class="font-mono text-xs uppercase text-ink/70">/ includes travel</span>
+                  </div>
+                  <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                    Covers travel to your home and complete troubleshooting to pinpoint the problem. No extra trip charges added on.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <div class="px-6 py-4 border-t-2 border-dashed border-ink/35 bg-kraft-100/70 font-mono text-xs space-y-1.5">
+                  <p>+ TRAVEL TO YOUR HOME INCLUDED</p>
+                  <p>+ ALL REPAIRS PRE-APPROVED BY YOU</p>
+                </div>
+                <div class="h-2.5 w-full ticket-perforation-bottom" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <!-- Ticket 2: One-Time Maintenance -->
+            <article class="reveal-item bg-kraft-50 border-2 border-ink shadow-hard flex flex-col justify-between">
+              <div>
+                <div class="h-2.5 w-full ticket-perforation-top" aria-hidden="true"></div>
+                <div class="px-6 pt-3 pb-4 border-b-2 border-dashed border-ink/35 flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold uppercase text-ink/70">TICKET #B-02</span>
+                  <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-kraft-200 border border-ink">SINGLE VISIT</span>
+                </div>
+                <div class="p-6 sm:p-7">
+                  <h3 class="font-display font-bold uppercase text-2xl text-ink mb-3">One-Time Maintenance</h3>
+                  <div class="flex items-baseline gap-2 mb-4">
+                    <span class="font-display font-bold text-6xl text-ink tabular-nums leading-none">$125</span>
+                    <span class="font-mono text-xs uppercase text-ink/70">/ per visit</span>
+                  </div>
+                  <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                    A thorough seasonal AC tune-up with zero contracts and zero sales pressure. Pay only for the visit you book.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <div class="px-6 py-4 border-t-2 border-dashed border-ink/35 bg-kraft-100/70 font-mono text-xs space-y-1.5">
+                  <p>+ ZERO CONTRACTS OR COMMITMENTS</p>
+                  <p>+ DISCOUNTS FOR MULTIPLE UNITS</p>
+                </div>
+                <div class="h-2.5 w-full ticket-perforation-bottom" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <!-- Ticket 3: Twice-a-Year Maintenance Plan -->
+            <article class="reveal-item bg-navy-900 text-kraft-50 border-2 border-ink shadow-hard-lg flex flex-col justify-between">
+              <div>
+                <div class="h-2.5 w-full ticket-perforation-top" aria-hidden="true"></div>
+                <div class="px-6 pt-3 pb-4 border-b-2 border-dashed border-aqua-400/35 flex items-center justify-between">
+                  <span class="font-mono text-xs font-bold uppercase text-aqua-400">TICKET #C-03</span>
+                  <span class="font-mono text-[11px] font-bold uppercase px-2 py-0.5 bg-aqua-400 text-ink border border-ink">2 VISITS / YR</span>
+                </div>
+                <div class="p-6 sm:p-7">
+                  <h3 class="font-display font-bold uppercase text-2xl text-kraft-50 mb-3">Twice-a-Year Plan</h3>
+                  <div class="flex items-baseline gap-2 mb-4">
+                    <span class="font-mono text-xs uppercase text-aqua-400">FROM</span>
+                    <span class="font-display font-bold text-6xl text-kraft-50 tabular-nums leading-none">$159</span>
+                  </div>
+                  <p class="text-kraft-200 text-sm sm:text-base leading-relaxed">
+                    Two full maintenance visits a year to keep your AC ready for peak Florida heat—still with zero long-term contracts.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <div class="px-6 py-4 border-t-2 border-dashed border-aqua-400/35 font-mono text-xs text-aqua-400 space-y-1.5">
+                  <p>+ SPRING &amp; FALL INSPECTIONS</p>
+                  <p>+ MULTI-UNIT DISCOUNTS AVAILABLE</p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                  <a
+                    href="https://housecallpro.com/book/Cool-Works-Heating-and-Cooling-LLC/d69f02eacda84422b735d37289356753"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full inline-flex items-center justify-center px-5 py-3 bg-sun-500 text-ink font-display font-bold uppercase tracking-wider text-base btn-hard whitespace-nowrap"
+                  >
+                    Book Service Online
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Pre-Approval Tear-Off Promise Strip -->
+          <div class="reveal-item bg-kraft-50 border-2 border-ink shadow-hard p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+              <p class="font-mono text-xs font-bold uppercase text-sun-600 mb-1">CUSTOMER AUTHORIZATION GUARANTEE</p>
+              <h3 class="font-display font-bold uppercase text-2xl text-ink mb-1">
+                All Repairs Pre-Approved by You &middot; Multi-Unit Discounts Available
+              </h3>
+              <p class="text-ink/80 text-sm sm:text-base">
+                Nothing gets repaired until you review the exact price and give the green light. Have more than one AC unit at home? Ask about our discounts for multiple units.
+              </p>
+            </div>
+            <a
+              href="tel:941-685-0194"
+              class="inline-flex items-center justify-center px-5 py-3 bg-navy-900 text-kraft-50 font-mono font-bold text-sm btn-hard whitespace-nowrap shrink-0 tabular-nums"
+            >
+              CALL 941-685-0194
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. HOW IT WORKS (4-STEP JOB CHECKLIST TIMELINE WITH SCROLL-TICKING CHECKBOXES) -->
+      <section class="py-16 sm:py-20 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl mb-12 reveal-item">
+            <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+              JOB CHECKLIST // HOW IT WORKS
+            </p>
+            <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance">
+              Four Clear Steps From Call to Cool Air
+            </h2>
+          </div>
+
+          <div class="relative">
+            <!-- Horizontal Connector Rule on Desktop -->
+            <div class="hidden lg:block absolute top-9 left-8 right-8 h-0.5 border-t-2 border-dashed border-ink/40" aria-hidden="true"></div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10">
+              <!-- Step 1 -->
+              <div class="checklist-step reveal-item bg-kraft-50 border-2 border-ink shadow-hard p-6 flex flex-col">
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <span class="font-mono text-xs font-bold uppercase px-2.5 py-1 bg-kraft-200 border border-ink tabular-nums">STEP 01</span>
+                  <div class="w-8 h-8 border-2 border-ink bg-white flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5 text-sun-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                      <path class="check-box-path" stroke-linecap="square" stroke-linejoin="miter" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">Book Online or Call</h3>
+                <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                  Schedule online in seconds or call <a href="tel:941-685-0194" class="font-mono font-bold text-ink underline decoration-2 decoration-sun-500 underline-offset-2 tabular-nums">941-685-0194</a> directly.
+                </p>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="checklist-step reveal-item bg-kraft-50 border-2 border-ink shadow-hard p-6 flex flex-col">
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <span class="font-mono text-xs font-bold uppercase px-2.5 py-1 bg-kraft-200 border border-ink tabular-nums">STEP 02</span>
+                  <div class="w-8 h-8 border-2 border-ink bg-white flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5 text-sun-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                      <path class="check-box-path" stroke-linecap="square" stroke-linejoin="miter" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">Get &ldquo;On My Way&rdquo; Text</h3>
+                <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                  Receive reminder emails and a text from your tech. Too hot to wait at home? We give you a <strong class="font-semibold text-ink">30-minute return window</strong>.
+                </p>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="checklist-step reveal-item bg-kraft-50 border-2 border-ink shadow-hard p-6 flex flex-col">
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <span class="font-mono text-xs font-bold uppercase px-2.5 py-1 bg-kraft-200 border border-ink tabular-nums">STEP 03</span>
+                  <div class="w-8 h-8 border-2 border-ink bg-white flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5 text-sun-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                      <path class="check-box-path" stroke-linecap="square" stroke-linejoin="miter" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">Upfront Diagnosis &amp; Approval</h3>
+                <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                  Under our $125 diagnostic fee, we find the fault, explain your options clearly, and wait for your approval before starting work.
+                </p>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="checklist-step reveal-item bg-kraft-50 border-2 border-ink shadow-hard p-6 flex flex-col">
+                <div class="flex items-center justify-between gap-3 mb-5">
+                  <span class="font-mono text-xs font-bold uppercase px-2.5 py-1 bg-aqua-400 border border-ink tabular-nums">STEP 04</span>
+                  <div class="w-8 h-8 border-2 border-ink bg-white flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-5 h-5 text-sun-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3">
+                      <path class="check-box-path" stroke-linecap="square" stroke-linejoin="miter" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                </div>
+                <h3 class="font-display font-bold uppercase text-2xl text-ink mb-2">Fixed Right</h3>
+                <p class="text-ink/80 text-sm sm:text-base leading-relaxed">
+                  Approved work is completed cleanly and verified for proper cooling performance before we wrap up the ticket.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. ABOUT JIM HOFFMAN (DEEP NAVY CONTRAST SECTION) -->
+      <section id="about" class="py-16 sm:py-20 bg-navy-900 text-kraft-50 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <!-- Asymmetrical Photo Column -->
+            <div class="lg:col-span-5 reveal-item">
+              <div class="border-2 border-ink bg-kraft-50 p-3 shadow-hard-light">
+                <div class="relative photo-warm-frame border-2 border-ink min-h-[300px] aspect-[4/4.2] overflow-hidden">
+                  <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-kraft-50">
+                    <p class="font-display font-bold uppercase text-xl">Jim Hoffman</p>
+                    <p class="font-mono text-xs text-aqua-400 mt-1">U.S. MARINE CORPS VETERAN &middot; HVAC SINCE 2005</p>
+                  </div>
+                  <img
+                    src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=1000&q=80"
+                    alt="Owner and HVAC technician Jim Hoffman working hands-on in the field"
+                    referrerpolicy="no-referrer"
+                    onerror="this.style.display='none'"
+                    class="photo-warm-img relative z-10 w-full h-full object-cover"
+                  />
+                </div>
+                <div class="pt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] font-bold text-ink">
+                  <span>JIM HOFFMAN // OWNER-TECH</span>
+                  <span>FL CLASS B LICENSE</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bio & Pull-Quote Column -->
+            <div class="lg:col-span-7 reveal-item">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-aqua-400 mb-3">
+                OWNER &amp; LEAD TECHNICIAN
+              </p>
+              <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-kraft-50 leading-[0.98] tracking-tight text-balance mb-6">
+                Meet Jim Hoffman: Marine Veteran, Parrish Neighbor, Working Tech
+              </h2>
+
+              <div class="space-y-4 text-kraft-200 text-base sm:text-lg leading-relaxed mb-8">
+                <p>
+                  Cool Works Heating &amp; Cooling, LLC is owned and operated by <strong class="text-kraft-50 font-semibold">Jim Hoffman</strong>, a U.S. Marine Corps veteran and longtime Manatee County resident who lives right here in Parrish.
+                </p>
+                <p>
+                  In the HVAC industry since <strong class="text-kraft-50 font-semibold">2005</strong> and holding a <strong class="text-kraft-50 font-semibold">Florida Class B HVAC contractor license</strong>, Jim didn’t build Cool Works to hand your home off to commissioned salespeople. He works in the field himself—diagnosing issues honestly and fixing what needs fixing.
+                </p>
+              </div>
+
+              <!-- Display Pull-Quote -->
+              <blockquote class="border-2 border-aqua-400 bg-navy-950 p-6 sm:p-8 shadow-hard-light">
+                <p class="font-display font-bold uppercase text-2xl sm:text-3xl text-kraft-50 leading-tight tracking-tight">
+                  &ldquo;Cool Works isn’t just our company name — it’s the standard we guarantee.&rdquo;
+                </p>
+                <footer class="font-mono text-xs uppercase tracking-wider text-aqua-400 mt-4">
+                  &mdash; JIM HOFFMAN, OWNER &middot; COOL WORKS HEATING &amp; COOLING, LLC
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. REVIEWS PLACEHOLDER SECTION (HANDWRITTEN NOTES PINNED TO A BOARD) -->
+      <section class="py-16 sm:py-20 bg-kraft-200/50 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12 reveal-item">
+            <div>
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+                SHOP CLIPBOARD // REVIEWS
+              </p>
+              <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance">
+                Notes From Local Homeowners
+              </h2>
+            </div>
+
+            <a
+              href="https://www.google.com/search?q=Cool+Works+Heating+%26+Cooling+LLC+Parrish+FL+reviews"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-3 bg-kraft-50 text-ink font-mono text-xs font-bold uppercase tracking-wider btn-hard whitespace-nowrap shrink-0"
+            >
+              <span>Read Our Google Reviews</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+            <article class="reveal-item relative bg-kraft-50 border-2 border-ink shadow-hard p-7 pt-9 sm:-rotate-1">
+              <!-- Pinned tack visual -->
+              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3.5 h-3.5 bg-sun-500 border-2 border-ink" aria-hidden="true"></span>
+              <p class="font-mono text-sm text-ink/75 leading-relaxed min-h-[96px]">
+                [Add real Google review here]
+              </p>
+              <div class="pt-4 mt-4 border-t-2 border-dashed border-ink/25 font-mono text-[11px] uppercase text-ink/60">
+                GOOGLE REVIEW SLOT 01
+              </div>
+            </article>
+
+            <article class="reveal-item relative bg-kraft-50 border-2 border-ink shadow-hard p-7 pt-9 sm:rotate-1">
+              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3.5 h-3.5 bg-navy-900 border-2 border-ink" aria-hidden="true"></span>
+              <p class="font-mono text-sm text-ink/75 leading-relaxed min-h-[96px]">
+                [Add real Google review here]
+              </p>
+              <div class="pt-4 mt-4 border-t-2 border-dashed border-ink/25 font-mono text-[11px] uppercase text-ink/60">
+                GOOGLE REVIEW SLOT 02
+              </div>
+            </article>
+
+            <article class="reveal-item relative bg-kraft-50 border-2 border-ink shadow-hard p-7 pt-9 sm:-rotate-1">
+              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3.5 h-3.5 bg-aqua-400 border-2 border-ink" aria-hidden="true"></span>
+              <p class="font-mono text-sm text-ink/75 leading-relaxed min-h-[96px]">
+                [Add real Google review here]
+              </p>
+              <div class="pt-4 mt-4 border-t-2 border-dashed border-ink/25 font-mono text-[11px] uppercase text-ink/60">
+                GOOGLE REVIEW SLOT 03
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. SERVICE AREAS (LUGGAGE / SHIPPING LABELS) -->
+      <section id="areas" class="py-16 sm:py-20 bg-kraft-50 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-7 reveal-item">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+                DISPATCH TERRITORY // SERVICE AREAS
+              </p>
+              <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance mb-5">
+                Parrish, Manatee County &amp; Sarasota County
+              </h2>
+              <p class="text-ink/80 text-base sm:text-lg leading-relaxed mb-8">
+                Based right in Parrish, Florida, Cool Works Heating &amp; Cooling provides fast, honest AC repair, maintenance, and system replacements across Manatee and Sarasota Counties. From Parrish and Lakewood Ranch to Bradenton, Palmetto, Ellenton, Ruskin, Sun City Center, and Sarasota, we know how relentlessly Florida’s heat and humidity test residential cooling systems.
+              </p>
+
+              <!-- Shipping / Luggage Tag List -->
+              <ul class="grid grid-cols-2 sm:grid-cols-4 gap-3" aria-label="Cities served">
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-34219</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Parrish</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-HILLSBOROUGH</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Ruskin</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-SCC</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Sun City Center</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-MANATEE</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Bradenton</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-MANATEE</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Palmetto</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-MANATEE</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Ellenton</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-LWR</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Lakewood Ranch</span>
+                  </div>
+                </li>
+                <li class="shipping-tag bg-kraft-100 border-2 border-ink px-3.5 py-2.5 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full border-2 border-ink bg-kraft-50 shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <span class="block font-mono text-[10px] text-ink/60">FL-SARASOTA</span>
+                    <span class="font-display font-bold uppercase text-sm text-ink">Sarasota</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="lg:col-span-5 reveal-item">
+              <div class="border-2 border-ink bg-kraft-100 p-3 shadow-hard-lg">
+                <div class="relative photo-warm-frame border-2 border-ink min-h-[260px] aspect-[4/3] overflow-hidden">
+                  <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-kraft-50">
+                    <p class="font-display font-bold uppercase text-xl">Manatee &amp; Sarasota Counties</p>
+                    <p class="font-mono text-xs text-aqua-400 mt-1">BASED IN PARRISH, FL</p>
+                  </div>
+                  <img
+                    src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80"
+                    alt="Florida residential home exterior in Manatee and Sarasota County service area"
+                    referrerpolicy="no-referrer"
+                    onerror="this.style.display='none'"
+                    class="photo-warm-img relative z-10 w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. AMERICAN HOME SHIELD BANNER -->
+      <section class="py-10 bg-navy-900 text-kraft-50 border-b-2 border-ink">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div>
+            <p class="font-mono text-xs font-bold uppercase tracking-widest text-aqua-400 mb-1">
+              HOME WARRANTY NOTICE // AHS
+            </p>
+            <h2 class="font-display font-bold uppercase text-2xl sm:text-3xl text-kraft-50">
+              Are You an American Home Shield Customer?
+            </h2>
+            <p class="text-kraft-200 text-sm sm:text-base mt-1">
+              Cool Works Heating &amp; Cooling also serves American Home Shield customers throughout our local service area.
+            </p>
+          </div>
+          <a
+            href="/american-home-shield-customers"
+            class="inline-flex items-center justify-center gap-2 px-5 py-3 bg-aqua-400 text-ink font-mono font-bold uppercase text-xs tracking-wider btn-hard whitespace-nowrap shrink-0"
+          >
+            <span>American Home Shield Info</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 11. FAQ (5 QUESTIONS) -->
+      <section id="faq" class="py-16 sm:py-20 border-b-2 border-ink">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-12 reveal-item">
+            <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+              FIELD MANUAL // FAQ
+            </p>
+            <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance">
+              Straight Answers Before You Book
+            </h2>
+          </div>
+
+          <div class="space-y-4 reveal-item" id="faq-list">
+            <!-- FAQ 1 -->
+            <div class="bg-kraft-50 border-2 border-ink shadow-hard">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-toggle w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-kraft-200/50 transition-colors"
+                  aria-expanded="true"
+                  aria-controls="faq-panel-1"
+                >
+                  <span class="flex items-baseline gap-3">
+                    <span class="font-mono text-xs font-bold text-sun-600 shrink-0">Q-01</span>
+                    <span class="font-display font-bold uppercase text-lg sm:text-xl text-ink">What does the $125 diagnostic fee cover?</span>
+                  </span>
+                  <span class="faq-symbol font-mono text-lg font-bold text-ink shrink-0" aria-hidden="true">&minus;</span>
+                </button>
+              </h3>
+              <div id="faq-panel-1" class="px-5 sm:px-6 pb-5 pt-1 border-t-2 border-dashed border-ink/25 text-ink/85 text-sm sm:text-base leading-relaxed">
+                Our $125 diagnostic fee includes both travel to your home and a full system diagnosis. Before we perform any repair, we give you the exact price and wait for your approval.
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-kraft-50 border-2 border-ink shadow-hard">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-toggle w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-kraft-200/50 transition-colors"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-2"
+                >
+                  <span class="flex items-baseline gap-3">
+                    <span class="font-mono text-xs font-bold text-sun-600 shrink-0">Q-02</span>
+                    <span class="font-display font-bold uppercase text-lg sm:text-xl text-ink">How fast can you come out, and do I have to wait at home?</span>
+                  </span>
+                  <span class="faq-symbol font-mono text-lg font-bold text-ink shrink-0" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-panel-2" class="hidden px-5 sm:px-6 pb-5 pt-1 border-t-2 border-dashed border-ink/25 text-ink/85 text-sm sm:text-base leading-relaxed">
+                You can check openings and book online or call 941-685-0194. We send reminder emails and an &ldquo;on my way&rdquo; text from your technician. If your house is too hot to wait inside, we also give you a 30-minute return window.
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-kraft-50 border-2 border-ink shadow-hard">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-toggle w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-kraft-200/50 transition-colors"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-3"
+                >
+                  <span class="flex items-baseline gap-3">
+                    <span class="font-mono text-xs font-bold text-sun-600 shrink-0">Q-03</span>
+                    <span class="font-display font-bold uppercase text-lg sm:text-xl text-ink">Do you do free second opinions?</span>
+                  </span>
+                  <span class="faq-symbol font-mono text-lg font-bold text-ink shrink-0" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-panel-3" class="hidden px-5 sm:px-6 pb-5 pt-1 border-t-2 border-dashed border-ink/25 text-ink/85 text-sm sm:text-base leading-relaxed">
+                Yes. If another contractor quoted a major repair or told you that you need a new AC system, we provide free, no-obligation second opinions so you know for sure.
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="bg-kraft-50 border-2 border-ink shadow-hard">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-toggle w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-kraft-200/50 transition-colors"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-4"
+                >
+                  <span class="flex items-baseline gap-3">
+                    <span class="font-mono text-xs font-bold text-sun-600 shrink-0">Q-04</span>
+                    <span class="font-display font-bold uppercase text-lg sm:text-xl text-ink">How do maintenance plans work — any contracts?</span>
+                  </span>
+                  <span class="faq-symbol font-mono text-lg font-bold text-ink shrink-0" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-panel-4" class="hidden px-5 sm:px-6 pb-5 pt-1 border-t-2 border-dashed border-ink/25 text-ink/85 text-sm sm:text-base leading-relaxed">
+                Zero contracts. Book a one-time maintenance visit for $125, or choose our twice-a-year maintenance plans starting at $159. Discounts are available if you have multiple units.
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="bg-kraft-50 border-2 border-ink shadow-hard">
+              <h3>
+                <button
+                  type="button"
+                  class="faq-toggle w-full px-5 sm:px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-kraft-200/50 transition-colors"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-5"
+                >
+                  <span class="flex items-baseline gap-3">
+                    <span class="font-mono text-xs font-bold text-sun-600 shrink-0">Q-05</span>
+                    <span class="font-display font-bold uppercase text-lg sm:text-xl text-ink">What AC brands do you work on?</span>
+                  </span>
+                  <span class="faq-symbol font-mono text-lg font-bold text-ink shrink-0" aria-hidden="true">+</span>
+                </button>
+              </h3>
+              <div id="faq-panel-5" class="hidden px-5 sm:px-6 pb-5 pt-1 border-t-2 border-dashed border-ink/25 text-ink/85 text-sm sm:text-base leading-relaxed">
+                We work with residential HVAC brands including Rheem, Trane, Payne, and Comfortmaker, and we also offer indoor air quality products and hard-to-find filters.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. CONTACT SECTION -->
+      <section id="contact" class="py-16 sm:py-20 bg-kraft-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+            <!-- Left Direct Contact -->
+            <div class="lg:col-span-5 reveal-item">
+              <p class="font-mono text-xs font-bold uppercase tracking-widest text-sun-600 mb-2">
+                DISPATCH DESK // CONTACT
+              </p>
+              <h2 class="font-display font-bold uppercase text-4xl sm:text-5xl text-ink leading-[0.98] tracking-tight text-balance mb-5">
+                Get Cool Works on the Job
+              </h2>
+              <p class="text-ink/80 text-base sm:text-lg leading-relaxed mb-8">
+                Call directly, book your time slot online, or send a service ticket note below.
+              </p>
+
+              <div class="border-2 border-ink bg-kraft-100 divide-y-2 divide-dashed divide-ink/30 shadow-hard mb-8">
+                <div class="p-4 sm:p-5">
+                  <p class="font-mono text-[11px] uppercase text-ink/65 mb-1">DIRECT PHONE</p>
+                  <a href="tel:941-685-0194" class="font-mono font-bold text-xl text-ink hover:text-sun-600 transition-colors tabular-nums">
+                    941-685-0194
+                  </a>
+                </div>
+                <div class="p-4 sm:p-5">
+                  <p class="font-mono text-[11px] uppercase text-ink/65 mb-1">EMAIL</p>
+                  <a href="mailto:Coolworks2016@yahoo.com" class="font-mono font-bold text-sm sm:text-base text-ink hover:text-sun-600 transition-colors break-all">
+                    Coolworks2016@yahoo.com
+                  </a>
+                </div>
+                <div class="p-4 sm:p-5">
+                  <p class="font-mono text-[11px] uppercase text-ink/65 mb-1">HOME BASE</p>
+                  <p class="font-display font-bold uppercase text-lg text-ink">Based in Parrish, FL</p>
+                  <p class="text-sm text-ink/75">Serving Manatee &amp; Sarasota Counties</p>
+                </div>
+              </div>
+
+              <a
+                href="https://housecallpro.com/book/Cool-Works-Heating-and-Cooling-LLC/d69f02eacda84422b735d37289356753"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-6 py-4 bg-sun-500 text-ink font-display font-bold uppercase tracking-wider text-base btn-hard whitespace-nowrap"
+              >
+                <span>Book Online via Housecall Pro</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+
+            <!-- Right Work Order Contact Form -->
+            <div class="lg:col-span-7 reveal-item">
+              <div class="bg-kraft-100 border-2 border-ink shadow-hard-lg">
+                <div class="px-6 py-4 bg-navy-900 text-kraft-50 border-b-2 border-ink flex items-center justify-between gap-4">
+                  <h3 class="font-display font-bold uppercase text-xl tracking-wide">
+                    Service Request Form
+                  </h3>
+                  <span class="font-mono text-xs text-aqua-400">DIRECT EMAIL TICKET</span>
+                </div>
+
+                <form id="contact-form" class="p-6 sm:p-8 space-y-4" novalidate>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="contact-name" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                        Your Name <span class="text-sun-600">*</span>
+                      </label>
+                      <input
+                        id="contact-name"
+                        name="name"
+                        type="text"
+                        required
+                        autocomplete="name"
+                        placeholder="Jane Smith"
+                        class="w-full px-3.5 py-3 bg-kraft-50 border-2 border-ink text-ink placeholder:text-ink/45 text-base"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="contact-phone" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                        Phone Number <span class="text-sun-600">*</span>
+                      </label>
+                      <input
+                        id="contact-phone"
+                        name="phone"
+                        type="tel"
+                        required
+                        autocomplete="tel"
+                        placeholder="(941) 555-0123"
+                        class="w-full px-3.5 py-3 bg-kraft-50 border-2 border-ink text-ink placeholder:text-ink/45 text-base"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label for="contact-email" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                        Email Address
+                      </label>
+                      <input
+                        id="contact-email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="you@example.com"
+                        class="w-full px-3.5 py-3 bg-kraft-50 border-2 border-ink text-ink placeholder:text-ink/45 text-base"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="contact-service" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                        Service Needed
+                      </label>
+                      <select
+                        id="contact-service"
+                        name="service"
+                        class="w-full px-3.5 py-3 bg-kraft-50 border-2 border-ink text-ink text-base"
+                      >
+                        <option value="AC Repair ($125 Diagnostic)">AC Repair ($125 Diagnostic)</option>
+                        <option value="Free Second Opinion">Free Second Opinion</option>
+                        <option value="One-Time Maintenance ($125)">One-Time Maintenance ($125)</option>
+                        <option value="Twice-a-Year Maintenance Plan (From $159)">Twice-a-Year Maintenance Plan (From $159)</option>
+                        <option value="New AC System Quote">New AC System Quote</option>
+                        <option value="Indoor Air Quality / Filters">Indoor Air Quality / Filters</option>
+                        <option value="American Home Shield Service">American Home Shield Service</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="contact-message" class="block font-mono text-xs font-bold uppercase text-ink mb-1.5">
+                      City &amp; Issue Details <span class="text-sun-600">*</span>
+                    </label>
+                    <textarea
+                      id="contact-message"
+                      name="message"
+                      rows="4"
+                      required
+                      placeholder="Tell us your city (e.g., Parrish, Bradenton, Lakewood Ranch) and what your AC is doing."
+                      class="w-full px-3.5 py-3 bg-kraft-50 border-2 border-ink text-ink placeholder:text-ink/45 text-base"
+                    ></textarea>
+                  </div>
+
+                  <div id="form-feedback" class="hidden p-4 border-2 border-ink font-mono text-xs font-bold" role="status" aria-live="polite"></div>
+
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                    <button
+                      type="submit"
+                      class="inline-flex items-center justify-center px-6 py-3.5 bg-sun-500 text-ink font-display font-bold uppercase tracking-wider text-base btn-hard whitespace-nowrap min-h-[48px]"
+                    >
+                      Send Message via Email
+                    </button>
+                    <p class="font-mono text-xs text-ink/75">
+                      Need immediate service? Call <a href="tel:941-685-0194" class="font-bold text-ink underline tabular-nums">941-685-0194</a>.
+                    </p>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy-900 text-kraft-200 py-10 border-t-2 border-ink">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <p class="font-display font-bold uppercase text-xl text-kraft-50 tracking-wide">
+            Cool Works Heating &amp; Cooling, LLC
+          </p>
+          <p class="font-mono text-xs text-aqua-400 mt-1">
+            BASED IN PARRISH, FL &middot; FLORIDA CLASS B HVAC CONTRACTOR &middot; U.S. MARINE CORPS VETERAN-OWNED
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-xs">
+          <a href="tel:941-685-0194" class="text-kraft-50 hover:text-aqua-400 transition-colors tabular-nums">941-685-0194</a>
+          <a href="mailto:Coolworks2016@yahoo.com" class="text-kraft-50 hover:text-aqua-400 transition-colors">Coolworks2016@yahoo.com</a>
+          <a href="/american-home-shield-customers" class="text-kraft-50 hover:text-aqua-400 transition-colors">AMERICAN HOME SHIELD</a>
+        </div>
+
+        <p class="font-mono text-xs text-kraft-200/80">
+          &copy; <span id="current-year"></span> Cool Works Heating &amp; Cooling, LLC.
+        </p>
+      </div>
+    </footer>
+
+    <!-- STICKY MOBILE BOTTOM BAR (HIGH CONTRAST, THICK BORDER, BIG CALL + BOOK BUTTONS) -->
+    <div
+      class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-kraft-100 border-t-2 border-ink px-3 py-2.5"
+      role="region"
+      aria-label="Quick contact actions"
+    >
+      <div class="grid grid-cols-2 gap-3 max-w-md mx-auto">
+        <a
+          href="tel:941-685-0194"
+          class="inline-flex items-center justify-center gap-2 h-12 bg-navy-900 text-kraft-50 font-display font-bold uppercase tracking-wider text-base btn-hard whitespace-nowrap"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span>Call Now</span>
+        </a>
+        <a
+          href="https://housecallpro.com/book/Cool-Works-Heating-and-Cooling-LLC/d69f02eacda84422b735d37289356753"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center h-12 bg-sun-500 text-ink font-display font-bold uppercase tracking-wider text-base btn-hard whitespace-nowrap"
+        >
+          <span>Book Online</span>
+        </a>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        // Dynamic copyright year
+        var yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // Mobile navigation toggle
+        var menuBtn = document.getElementById('mobile-menu-btn');
+        var mobileMenu = document.getElementById('mobile-menu');
+        var iconOpen = document.getElementById('menu-icon-open');
+        var iconClose = document.getElementById('menu-icon-close');
+
+        function setMenuOpen(isOpen) {
+          if (!mobileMenu || !menuBtn || !iconOpen || !iconClose) return;
+          mobileMenu.classList.toggle('hidden', !isOpen);
+          iconOpen.classList.toggle('hidden', isOpen);
+          iconClose.classList.toggle('hidden', !isOpen);
+          menuBtn.setAttribute('aria-expanded', String(isOpen));
+        }
+
+        if (menuBtn) {
+          menuBtn.addEventListener('click', function () {
+            var expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+            setMenuOpen(!expanded);
+          });
+        }
+
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMenuOpen(false);
+          });
+        });
+
+        // Accessible FAQ accordion
+        document.querySelectorAll('.faq-toggle').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var isExpanded = btn.getAttribute('aria-expanded') === 'true';
+            var panelId = btn.getAttribute('aria-controls');
+            var panel = panelId ? document.getElementById(panelId) : null;
+            var symbol = btn.querySelector('.faq-symbol');
+
+            btn.setAttribute('aria-expanded', String(!isExpanded));
+            if (panel) {
+              panel.classList.toggle('hidden', isExpanded);
+            }
+            if (symbol) {
+              symbol.textContent = isExpanded ? '+' : '\u2212';
+            }
+          });
+        });
+
+        // Purposeful motion: section fade-up, stamp thumps, and checklist ticks
+        var prefersReducedMotion =
+          window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+          document.documentElement.classList.add('js-anim-ready');
+
+          var revealObserver = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  var el = entry.target;
+                  if (el.classList.contains('reveal-item')) {
+                    el.classList.add('is-visible');
+                  }
+                  if (el.classList.contains('stamp-thump')) {
+                    el.classList.add('is-stamped');
+                  }
+                  if (el.classList.contains('checklist-step')) {
+                    el.classList.add('is-checked');
+                  }
+                  obs.unobserve(el);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -20px 0px' }
+          );
+
+          document.querySelectorAll('.reveal-item, .stamp-thump, .checklist-step').forEach(function (el, index) {
+            if (el.classList.contains('reveal-item') || el.classList.contains('stamp-thump')) {
+              el.style.transitionDelay = String((index % 4) * 55) + 'ms';
+            }
+            revealObserver.observe(el);
+          });
+        }
+
+        // Contact form validation & mailto fallback
+        var form = document.getElementById('contact-form');
+        var feedback = document.getElementById('form-feedback');
+
+        function showFeedback(message, isError) {
+          if (!feedback) return;
+          feedback.textContent = message;
+          feedback.classList.remove('hidden', 'bg-sun-500', 'bg-aqua-400', 'text-ink');
+          if (isError) {
+            feedback.classList.add('bg-sun-500', 'text-ink');
+          } else {
+            feedback.classList.add('bg-aqua-400', 'text-ink');
+          }
+        }
+
+        if (form) {
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            var name = document.getElementById('contact-name').value.trim();
+            var phone = document.getElementById('contact-phone').value.trim();
+            var email = document.getElementById('contact-email').value.trim();
+            var service = document.getElementById('contact-service').value;
+            var message = document.getElementById('contact-message').value.trim();
+
+            if (!name || !phone || !message) {
+              showFeedback('REQUIRED: PLEASE ENTER YOUR NAME, PHONE NUMBER, AND ISSUE DETAILS.', true);
+              return;
+            }
+
+            if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+              showFeedback('PLEASE ENTER A VALID EMAIL ADDRESS OR LEAVE THE EMAIL FIELD BLANK.', true);
+              return;
+            }
+
+            var subject = 'HVAC Service Request: ' + service + ' - ' + name;
+            var body =
+              'Name: ' + name + '\n' +
+              'Phone: ' + phone + '\n' +
+              'Email: ' + (email || 'Not provided') + '\n' +
+              'Service Needed: ' + service + '\n\n' +
+              'Details:\n' + message;
+
+            var mailtoUrl =
+              'mailto:Coolworks2016@yahoo.com?subject=' +
+              encodeURIComponent(subject) +
+              '&body=' +
+              encodeURIComponent(body);
+
+            showFeedback(
+              'OPENING EMAIL APP TO SEND REQUEST TO Coolworks2016@yahoo.com — OR CALL 941-685-0194.',
+              false
+            );
+
+            window.location.href = mailtoUrl;
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
